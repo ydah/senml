@@ -5,10 +5,10 @@
   },
   "senml-units.csv": {
     "url": "https://www.iana.org/assignments/senml/senml-units.csv",
-    "sha256": "8f94907f7fbbe7d28bee6cf5d887ebbf73e2ded545f7376041031038e185eaee"
+    "sha256": "135965230e8b69338500ce987c697e8b1e739f81d9b04d63af6e0cca8835140a"
   },
   "senml-labels.csv": {
     "url": "https://www.iana.org/assignments/senml/senml-labels.csv",
-    "sha256": "79ac1b9e534cae3dc934a1b98580d46b4269d05cb3cdac2f747f947a8e1386f4"
+    "sha256": "1a200faad42ec4169f383b74ddcf207a0c4a362b255aef631daa3886372910e8"
   }
 }

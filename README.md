@@ -1,12 +1,14 @@
-<h1 align="center">SenML</h1>
+<h1 align="center">
+  <a href="https://ydah.github.io/senml/"><img src="docs/favicon.svg" width="80" alt=""></a><br>
+  senml
+</h1>
 
 <p align="center">Sensor measurements with base resolution, streams, and CBOR.</p>
 
 <p align="center">
-  <a href="https://rubygems.org/gems/senml"><img src="https://img.shields.io/gem/v/senml" alt="Gem version"></a>
-  <a href="https://github.com/ydah/senml/actions/workflows/main.yml"><img src="https://github.com/ydah/senml/actions/workflows/main.yml/badge.svg?branch=main" alt="CI"></a>
-  <a href="https://www.ruby-lang.org/"><img src="https://img.shields.io/badge/Ruby-%3E%3D%203.3-CC342D?logo=ruby&amp;logoColor=white" alt="Ruby 3.3 or later"></a>
-  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
+  <a href="https://rubygems.org/gems/senml"><img src="https://img.shields.io/gem/v/senml?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
+  <a href="senml.gemspec"><img src="https://img.shields.io/badge/Ruby-3.3%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.3.0"></a>
+  <a href="https://github.com/ydah/senml/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/senml/main.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
 </p>
 
 <p align="center">
